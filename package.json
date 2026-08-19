@@ -1,0 +1,21 @@
+{
+  "name": "kbo-score-proxy",
+  "version": "0.1.0",
+  "description": "KBO 경기 일정/스코어를 서버에서 대신 가져와(스크래핑) 프론트엔드에 JSON으로 제공하는 개인용 프록시 서버. 비상업적 용도로만 사용하세요.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "node-cache": "^5.1.2"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
